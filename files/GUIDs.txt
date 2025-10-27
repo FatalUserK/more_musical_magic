@@ -1,0 +1,63 @@
+{d3d376b6-af21-4ae3-917c-3e8fb781b724} bank:/Master Bank
+{4bce5662-de5a-06a1-1735-b4714672b1bc} bank:/Master Bank.strings
+{6243b944-5c27-4fae-8819-f630d9291a9f} bank:/Ocarina
+{70869098-ff2a-49c5-bb4c-d38f454a2ee2} bank:/music
+{91582d81-bc04-4e28-971c-5f71aeefedd7} bank:/my_mod_audio
+{fd1ec6a6-24b7-4a2e-9988-9733b99dc81e} bus:/
+{ab2beddd-fa07-445b-a933-d5cca76adb6e} bus:/UNASSIGNED 2
+{1a5d4dc3-8fc9-4261-a499-f3f6b0202e17} bus:/UNASSIGNED 3
+{0b728e09-75ca-402a-994c-60d2966e6400} bus:/UNASSIGNED 4
+{c77e6e4c-f45c-48ef-911b-7981915e0fd8} bus:/ambience+reverb
+{f34de4a2-1c20-4c14-99a0-eeb17d2f30a1} bus:/ambient
+{2cbf3aea-7bb4-4ea3-a5d4-bf22bf26f0d0} bus:/distant_reverb
+{af5b14c7-ccc0-43a9-aa70-65cd8f5344a4} bus:/game_sfx
+{8f8e9fd3-8a5c-4873-8776-2d3f3be234a5} bus:/lowpass
+{4686115c-5062-400a-b903-d03d5c45527e} bus:/music
+{5499ef15-f83e-4e92-9144-d53eab549f87} bus:/music_intro_etc
+{9e5f6674-ecca-4cb3-9e39-050604be24e9} bus:/music_reverb
+{8340afee-1bfb-481c-8b65-a1721703356c} bus:/reverb
+{40bdfd79-5dfd-4303-8a71-0792c637c380} bus:/ui
+{e21f27fe-5cf5-4b20-97dd-2b9a2e5ee8f1} event:/music/thebiome/01
+{062f99d2-b6c1-4ff2-97e3-a45a5c80a1e5} event:/ocarina_notes/A#2/create
+{215e4268-e932-445a-8bc1-a8b746010496} event:/ocarina_notes/A#3/create
+{caf3c05a-f1ff-4f85-b405-029257679e7f} event:/ocarina_notes/A2/create
+{9646fa0b-d9f1-4768-9c3c-f48edb1a4132} event:/ocarina_notes/A3/create
+{da453fd3-6866-4cda-8eab-3d917b4ce4f1} event:/ocarina_notes/B2/create
+{9514b6d8-2527-42fd-afd1-a9dea31c560f} event:/ocarina_notes/B3/create
+{21495a64-9652-42df-9a38-9492aae19cdd} event:/ocarina_notes/C#2/create
+{5000efc5-34f9-45c2-bd68-5712b936c218} event:/ocarina_notes/C#3/create
+{26a3ed34-44c0-477f-8a87-8089173daf4b} event:/ocarina_notes/C2/create
+{da5e00bc-2398-45fc-8256-576e5df731fd} event:/ocarina_notes/C3/create
+{3564d941-bf2d-4b6c-be56-0bf0669d7fda} event:/ocarina_notes/C4/create
+{b840bc05-df06-478b-a646-f4b897ad1393} event:/ocarina_notes/D#2/create
+{12caf63a-f154-4622-bdf4-3276f8020c13} event:/ocarina_notes/D#3/create
+{fa7f7ed2-239b-4174-a04d-84cff3e1a8d2} event:/ocarina_notes/D2/create
+{96e6474d-294b-4605-9c00-6ee80d291c81} event:/ocarina_notes/D3/create
+{8babd3bf-035c-4cc7-8a6d-33a3c3f117d1} event:/ocarina_notes/E2/create
+{8567d9dc-2441-46b3-a0fc-f6fe52826065} event:/ocarina_notes/E3/create
+{608774be-ddab-4c3c-b3e8-8adf2010a681} event:/ocarina_notes/F#2/create
+{68ea1e22-217c-4f5a-af83-b248c078af02} event:/ocarina_notes/F#3/create
+{e9ae03d1-c92c-4741-ad62-87d688736322} event:/ocarina_notes/F2/create
+{05a67490-10f6-4c6b-8d5c-06f428cb03ad} event:/ocarina_notes/F3/create
+{d1fe809a-799d-46a8-b291-1db6ca114ef6} event:/ocarina_notes/G#2/create
+{cdbf6f98-a2ac-4dde-bad3-d0686a84e4fa} event:/ocarina_notes/G#3/create
+{d8a3830d-cd88-475c-8d30-35c68a0a770c} event:/ocarina_notes/G2/create
+{ba04353d-2844-4480-9701-693cc008749c} event:/ocarina_notes/G3/create
+{2f99f806-4b51-4b0a-a879-566644591f29} parameter:/Migration Name Conflict (3)/lowpass
+{6864bf18-2f50-4b34-aecc-63c1bdf7fdf4} parameter:/Migration Name Conflict (4)/Distance
+{3da3b373-6947-423a-8390-88e51b241abe} parameter:/energy
+{46386bcb-e60e-44f0-9291-6f9a998daa36} parameter:/energy_special
+{ddf75d16-bdbe-4460-908b-0a29bd483835} parameter:/lowpass
+{019ee262-8238-4b72-a540-1e0b1d507f64} parameter:/start1
+{21030db6-41fa-4a82-bd62-38d1fade798e} parameter:/start2
+{5bb3a689-d8e4-4f37-b67c-d6beed4b8e74} parameter:/start3
+{81f72114-38dc-432b-894f-5fd250019bdf} parameter:/start4
+{dadeda7a-c13b-484b-929e-d3c513e7173b} snapshot:/cave
+{bc5e80f9-a380-47c9-8799-3e02eea94feb} snapshot:/drugged
+{310cecea-3674-4ea8-a6ac-2a8facd05638} snapshot:/hills
+{2aa42396-4f12-4e40-9319-c51683cc06d1} snapshot:/music_duck
+{53a7180c-9635-4a37-a2b8-fb8001ac66ff} snapshot:/music_reverb
+{fcb63c0a-331d-44e6-bf64-cfa8c5b6e6e7} snapshot:/snowcave
+{8c3abc6b-141a-42fe-9d0f-eefcf03cd52f} snapshot:/teleport_nearby
+{c9b0b78b-9869-4058-91fb-73188f7b9103} snapshot:/underwater
+{a0219622-35b0-4a2d-8de4-650884606931} snapshot:/vault
