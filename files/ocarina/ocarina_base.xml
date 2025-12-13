@@ -1,0 +1,21 @@
+<Entity name="$projectile_default" tags="projectile_player" >
+	<Base file="mods/more_musical_magic/files/note_base.xml" >
+	    <VariableStorageComponent
+	    	value_string="ocarina"
+	    />
+	</Base>
+	
+	<LuaComponent
+		script_source_file="mods/more_musical_magic/files/rituals/ocarina.lua"
+		execute_on_added="1"
+		remove_after_executed="1"
+		>
+	</LuaComponent>
+
+	<AudioComponent
+		file="mods/more_musical_magic/files/Ocarina.bank"
+		event_root="ocarina_notes/A#2"
+		set_latest_event_position="1" >
+	</AudioComponent>
+
+</Entity>
